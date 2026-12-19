@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/go-widgets/painter v0.22.0
-	github.com/go-widgets/toolkit v0.433.1
+	github.com/go-widgets/toolkit v0.437.0
 )
 
 require (
