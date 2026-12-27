@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/go-widgets/painter v0.25.0
-	github.com/go-widgets/toolkit v0.440.6
+	github.com/go-widgets/toolkit v0.461.0
 )
 
 require (
@@ -29,7 +29,7 @@ require (
 	github.com/go-simd/floats v0.44.1 // indirect
 	github.com/go-simd/highway v0.0.14 // indirect
 	github.com/go-typeset/bidi v0.3.1 // indirect
-	github.com/go-widgets/mvvm v0.15.0 // indirect
+	github.com/go-widgets/mvvm v0.16.0 // indirect
 	github.com/go-widgets/textinput v0.1.0 // indirect
 	github.com/go-widgets/vcs v0.1.0 // indirect
 	github.com/sergeymakinen/go-bmp v1.0.0 // indirect
